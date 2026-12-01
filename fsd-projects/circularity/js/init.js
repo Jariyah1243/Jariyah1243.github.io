@@ -40,6 +40,8 @@ var init = function (window) {
         drawCircle();
         drawCircle();
         drawCircle();
+        circles[0]
+
 
 
 
@@ -59,6 +61,12 @@ var init = function (window) {
         */
         function update() {
             // TODO 4 : Update the position of each circle using physikz.updatePosition()
+            physikz.updatePosition(/* bracket notation to access the first circle */);
+            physikz.updatePosition(/* bracket notation to access the second circle */);
+            physikz.updatePosition(/* bracket notation to access the third circle */);
+            physikz.updatePosition(/* bracket notation to access the fourth circle */);
+            physikz.updatePosition(/* bracket notation to access the fifth circle */);
+
 
             
             // TODO 5 : Call game.checkCirclePosition() on your circles
